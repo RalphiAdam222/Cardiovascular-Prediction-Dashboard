@@ -1,0 +1,6 @@
+{
+  "name": "Framingham Heart Study Dashboard",
+  "description": "Dashboard interaktif prediksi risiko penyakit jantung 10 tahun menggunakan metode ADASYN dan XGBoost pada dataset Framingham Heart Study.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
